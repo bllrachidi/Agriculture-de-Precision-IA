@@ -1,0 +1,18 @@
+# Node.js
+frontend/node_modules/
+frontend/dist/
+
+# Python
+backend/**/__pycache__/
+*.pyc
+*.pyo
+
+# Environnements virtuels
+venv/
+_env/
+
+# Fichiers sensibles
+*.env
+
+# Logs
+*.log
